@@ -1,0 +1,31 @@
+{
+  "config": "OPS_raw",
+  "kind": "ops",
+  "seed": 42,
+  "fingerprint": "0f0f73eccb0a14f8a7bef089fbb319fb3943ba35a256b6e0c1b2da3b43ebdde7",
+  "n_train": 1594,
+  "n_train_pos": 321,
+  "feature_indices": [],
+  "epochs": 60,
+  "training_seconds": 5.1172442343086,
+  "peak_gpu_bytes": 133627904,
+  "device": "cuda",
+  "reload_max_abs_diff": 0.0,
+  "cv_oof_theta": 0.5,
+  "cv_oof_theta_provenance": {
+    "criterion": "f1",
+    "grid_min": 0.05,
+    "grid_max": 0.95,
+    "grid_size": 91,
+    "selected_threshold": 0.5,
+    "inner_oof_score": 0.9267515923566879,
+    "n_tied": 16,
+    "n_inner_oof": 1594,
+    "source": "inner_oof_only",
+    "source_file": "opssat_study/results/offline_campaigns/feature_transfer_fc_ops_v4_nested_cv/oof_predictions/OPS_raw_seed42.csv",
+    "source_sha256": "62c9a176332c5c0e0e1388ad7ec48d8a01760446971153c4bffbcbff05919f32"
+  },
+  "training_set_fit_f1_at_0.5": 0.9968847352024922,
+  "official_test_evaluated": false,
+  "smoke": false
+}

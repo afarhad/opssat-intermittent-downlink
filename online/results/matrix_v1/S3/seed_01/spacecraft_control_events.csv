@@ -1,0 +1,3 @@
+time_ns,event
+11500000000000,transmitter_outage_start
+11900000000000,transmitter_outage_end

@@ -1,0 +1,75 @@
+{
+  "formula": "scale=max((Q3-Q1)/1.349,1e-9); z=clip((v-median)/scale,-50,50)",
+  "fitted_on": "nominal segments of the fitting subset only",
+  "n_fit_segments": 852,
+  "n_nominal_used": 679,
+  "fit_index_hash": "551f34cb50f623d2acec02db",
+  "channels": {
+    "CADC0872": {
+      "median": 2.11159e-06,
+      "scale": 2.6297924388435883e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 168,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0873": {
+      "median": -1.04748e-06,
+      "scale": 2.630346553002224e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 196,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0874": {
+      "median": 3.24887e-06,
+      "scale": 2.5644329132690883e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 51,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0884": {
+      "median": 0.460692,
+      "scale": 0.5324303187546331,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 64,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0886": {
+      "median": 0.0137556,
+      "scale": 0.24939584877687174,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 3,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0888": {
+      "median": 0.0540137,
+      "scale": 0.3782965159377317,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 75,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0890": {
+      "median": 0.134246,
+      "scale": 0.40327512972572277,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 1,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0892": {
+      "median": 0.0564597,
+      "scale": 0.3472023721275019,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 70,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0894": {
+      "median": 0.0105685,
+      "scale": 0.08637138621200889,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 51,
+      "fallback_to_all_nominal": false
+    }
+  },
+  "fold": 4,
+  "inner": 0,
+  "val_index_hash": "ee3b8044ee3fe17647a02fb7"
+}

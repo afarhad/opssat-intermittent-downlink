@@ -1,0 +1,2 @@
+criterion,min_elevation_deg,step_ms,horizon_ms,orbiter_index,orbiter_node_id,gateway_node_id,gateway_mac,selected_beam_id,observed_elevation_min_deg,observed_elevation_max_deg,orbit_epoch_offset_seconds
+geometric_selected_orbiter_to_gateway_sgp4_epoch_scan,1,1000,42000000,0,0,2,00:00:00:00:00:05,1,-85.8849,79.186,0

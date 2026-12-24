@@ -1,0 +1,59 @@
+{
+  "package_modules": {
+    "common.py": "d5a84635c10242817ed3ebf9ec76e014604e92daac19aeaac7129837151c62b7",
+    "dataset_adapter.py": "37d1577d46fe301eea4035d30223210b9ca52c229a25edb4ea44d67f9378a3d9",
+    "feature_pipeline.py": "b27a560dfb7e6e6c2d0f762e974369cc18f4723919e32ed366591e7ba693300a",
+    "cv_design.py": "5224b25c102876bc16c225a93f5db0494a32cd44464877b2d2eb22e647e60068",
+    "models.py": "ae585555ccc2fa2c01746722fd1cacb34fcd52ff1b7c93f4bfcafdca0e5dec05",
+    "metrics.py": "9bdea20cc4de250b4bb95011243996d197016b8a1ca65d000b9ebc2dded61026",
+    "nested_thresholds.py": "d9ff5f19ee24dc707837ccb766cf3c6ca3250ecba2fbca3174f37c8da04ae2dd",
+    "train_cv.py": "a44c5d7f4f2948f50710cca5a3881fdeef264ce0984b3d94a09e18bb8cd0474c",
+    "original_source/sota_recovery/features.py": "216e1c54e7b9201113cc5f5bfa43b29315d65cf5935e312b5fa01d6a0d5bc05e"
+  },
+  "code_fingerprint": "feb5a7959d16ad0ed24c6e597cf11cb044ca59a242278684cffbb4395ea8c380",
+  "inputs": {
+    "dataset.csv": {
+      "actual": "b524177da6f516d5c9f63c7acbc385341f0ad42046ef20c1bed2d25e51b98f02",
+      "expected": "b524177da6f516d5c9f63c7acbc385341f0ad42046ef20c1bed2d25e51b98f02",
+      "match": true
+    },
+    "segments.csv": {
+      "actual": "d5201e9e751eb2a53a0ff7c11567dc4239f594ea4b479b2aa66fe67ddcbcb9ba",
+      "expected": "d5201e9e751eb2a53a0ff7c11567dc4239f594ea4b479b2aa66fe67ddcbcb9ba",
+      "match": true
+    },
+    "prepared_supervised.npz": {
+      "actual": "5fd1317e0536dc9180e1990d868e8b791e3c4941125d407b17471fe434544151",
+      "expected": "5fd1317e0536dc9180e1990d868e8b791e3c4941125d407b17471fe434544151",
+      "match": true
+    },
+    "feature_spec.json": {
+      "actual": "44e757155b06cd202dce375f3a7954b494337f7e53557174ec9565c1c0332a1f",
+      "expected": "44e757155b06cd202dce375f3a7954b494337f7e53557174ec9565c1c0332a1f",
+      "match": true
+    },
+    "features.py": {
+      "actual": "216e1c54e7b9201113cc5f5bfa43b29315d65cf5935e312b5fa01d6a0d5bc05e",
+      "expected": "216e1c54e7b9201113cc5f5bfa43b29315d65cf5935e312b5fa01d6a0d5bc05e",
+      "match": true
+    },
+    "opssat_study/data/dataset.csv": {
+      "actual": "b524177da6f516d5c9f63c7acbc385341f0ad42046ef20c1bed2d25e51b98f02",
+      "expected": "b524177da6f516d5c9f63c7acbc385341f0ad42046ef20c1bed2d25e51b98f02",
+      "match": true
+    },
+    "opssat_study/data/segments.csv": {
+      "actual": "d5201e9e751eb2a53a0ff7c11567dc4239f594ea4b479b2aa66fe67ddcbcb9ba",
+      "expected": "d5201e9e751eb2a53a0ff7c11567dc4239f594ea4b479b2aa66fe67ddcbcb9ba",
+      "match": true
+    }
+  },
+  "reused_sources": {
+    "original_source/sota_recovery/features.py": "verbatim copy of OPS_SAT_SOTA_RECOVERY/sota_recovery/features.py",
+    "models.py FCNN/DilatedBlock/OpsSatNet": "verbatim from OPS_SAT_FeatureTransfer_V3/campaign.py",
+    "feature_pipeline.fit_channel_calibration/make_features": "from OPS_SAT_Offline_V4/data_cv.py",
+    "cv_design.stratified_folds": "from OPS_SAT_Offline_V4/data_cv.py::make_folds",
+    "dataset_adapter.load_training_only": "from OPS_SAT_Offline_V4/data_cv.py (paths generalised)",
+    "not_used": "OPS_SAT_Offline_V5 data_cv.py/raw_v5.py (modified feature extractor) deliberately NOT imported"
+  }
+}

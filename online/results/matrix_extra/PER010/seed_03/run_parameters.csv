@@ -1,0 +1,2 @@
+run_seed,horizon_ms,samples_per_frame,store_capacity,tx_interval_ms,tau_s,grace_s,gateway_phy_error_rate,feeder_extra_loss_db,tx_outages_ms,beam_set,partial_units,source_rows,orbiter_index,orbiter_node,gateway_node,gateway_mac,feeder_beam,feeder_tx_output_loss_db
+3,42000000,32,50000,20,1800,120,0.1,0,"",all,withhold,78315,0,0,2,00:00:00:00:00:05,1,1.75

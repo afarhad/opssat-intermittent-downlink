@@ -1,0 +1,72 @@
+{
+ "inputs": "stored test predictions only; no model run; nothing selected on test",
+ "check_stored_contrasts_reproduced": true,
+ "n_boot": 2000,
+ "boot_seed": 20261119,
+ "rows": [
+  {
+   "candidate": "LOCKED",
+   "baseline": "OPS_raw",
+   "metric": "f1",
+   "rule": "both_selected_theta",
+   "candidate_theta": 0.45,
+   "baseline_theta_seeds": "0.50 0.83 0.44 0.31 0.17",
+   "baseline_theta_mean": 0.45,
+   "candidate_f1": 0.9688888888888889,
+   "baseline_f1_mean": 0.9541200442404213,
+   "mean_diff": 0.014768844648467616,
+   "boot_ci95_low": -0.001570671368850232,
+   "boot_ci95_high": 0.030559941612349546,
+   "boot_share_A_better": 0.9595,
+   "verdict": "No clear difference"
+  },
+  {
+   "candidate": "LOCKED",
+   "baseline": "FCNN_18",
+   "metric": "f1",
+   "rule": "both_selected_theta",
+   "candidate_theta": 0.45,
+   "baseline_theta_seeds": "0.68 0.80 0.76 0.75 0.73",
+   "baseline_theta_mean": 0.744,
+   "candidate_f1": 0.9688888888888889,
+   "baseline_f1_mean": 0.9533055463219009,
+   "mean_diff": 0.015583342566988012,
+   "boot_ci95_low": -0.006711532337296777,
+   "boot_ci95_high": 0.03909717982823244,
+   "boot_share_A_better": 0.9045,
+   "verdict": "No clear difference"
+  },
+  {
+   "candidate": "LOCKED",
+   "baseline": "OPS_110",
+   "metric": "f1",
+   "rule": "both_selected_theta",
+   "candidate_theta": 0.45,
+   "baseline_theta_seeds": "0.60 0.24 0.58 0.17 0.81",
+   "baseline_theta_mean": 0.48,
+   "candidate_f1": 0.9688888888888889,
+   "baseline_f1_mean": 0.9554154859274078,
+   "mean_diff": 0.01347340296148114,
+   "boot_ci95_low": -0.0015126313271872165,
+   "boot_ci95_high": 0.027669899549574974,
+   "boot_share_A_better": 0.961,
+   "verdict": "No clear difference"
+  },
+  {
+   "candidate": "LOCKED",
+   "baseline": "HistGB_110",
+   "metric": "f1",
+   "rule": "both_selected_theta",
+   "candidate_theta": 0.45,
+   "baseline_theta_seeds": "0.48 0.48 0.48 0.48 0.48",
+   "baseline_theta_mean": 0.48,
+   "candidate_f1": 0.9688888888888889,
+   "baseline_f1_mean": 0.9585253456221198,
+   "mean_diff": 0.010363543266769137,
+   "boot_ci95_low": -0.012863940051260913,
+   "boot_ci95_high": 0.03703175281780087,
+   "boot_share_A_better": 0.819,
+   "verdict": "No clear difference"
+  }
+ ]
+}

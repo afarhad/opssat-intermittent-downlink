@@ -1,0 +1,20 @@
+{
+ "source": "emulator",
+ "precision": "float",
+ "split": "all",
+ "segments": 2123,
+ "clock_hz": 48000000,
+ "firmware_sha256": "35d9269f6056ff1b5f06fadb68c34b1177eb9bc91b145f155e3460c791f8fc05",
+ "flash_bytes": 62100,
+ "static_ram_bytes": 19224,
+ "model_bytes": 48640,
+ "work_bytes": 12480,
+ "input_bytes": 6240,
+ "started": "2026-12-24T16:42:20",
+ "finished": "2026-12-24T16:42:40",
+ "stack_bytes": 540,
+ "decisions_different_from_reference": 2,
+ "max_score_difference_to_ground_program": 1.5471975799676665,
+ "max_score_difference_to_reference": 1.5150415304901226,
+ "test_f1": 0.9646017699115044
+}

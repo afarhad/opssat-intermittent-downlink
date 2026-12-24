@@ -1,0 +1,122 @@
+{
+  "calibration": {
+    "CADC0872": [
+      9.477555e-07,
+      2.605733876945886e-05,
+      1.0
+    ],
+    "CADC0873": [
+      -4.535385e-07,
+      2.5672053372868795e-05,
+      1.0
+    ],
+    "CADC0874": [
+      3.9702e-06,
+      2.5480559673832473e-05,
+      1.0
+    ],
+    "CADC0884": [
+      0.42425,
+      0.542513194959229,
+      5.0
+    ],
+    "CADC0886": [
+      0.0137556,
+      0.26976927353595254,
+      5.0
+    ],
+    "CADC0888": [
+      0.0591636,
+      0.40868402520385466,
+      5.0
+    ],
+    "CADC0890": [
+      0.183329,
+      0.47063910303928835,
+      5.0
+    ],
+    "CADC0892": [
+      0.0672288,
+      0.3742461082283173,
+      1.0
+    ],
+    "CADC0894": [
+      0.00792631,
+      0.127939214232765,
+      1.0
+    ]
+  },
+  "record": {
+    "formula": "scale=max((Q3-Q1)/1.349,1e-9); z=clip((v-median)/scale,-50,50)",
+    "fitted_on": "nominal segments of the fitting subset only",
+    "n_fit_segments": 1594,
+    "n_nominal_used": 1273,
+    "fit_index_hash": "8a6c04edcd10032cf4e3f164",
+    "channels": {
+      "CADC0872": {
+        "median": 9.477555e-07,
+        "scale": 2.605733876945886e-05,
+        "cadence_s": 1.0,
+        "n_nominal_segments": 315,
+        "fallback_to_all_nominal": false
+      },
+      "CADC0873": {
+        "median": -4.535385e-07,
+        "scale": 2.5672053372868795e-05,
+        "cadence_s": 1.0,
+        "n_nominal_segments": 366,
+        "fallback_to_all_nominal": false
+      },
+      "CADC0874": {
+        "median": 3.9702e-06,
+        "scale": 2.5480559673832473e-05,
+        "cadence_s": 1.0,
+        "n_nominal_segments": 96,
+        "fallback_to_all_nominal": false
+      },
+      "CADC0884": {
+        "median": 0.42425,
+        "scale": 0.542513194959229,
+        "cadence_s": 5.0,
+        "n_nominal_segments": 122,
+        "fallback_to_all_nominal": false
+      },
+      "CADC0886": {
+        "median": 0.0137556,
+        "scale": 0.26976927353595254,
+        "cadence_s": 5.0,
+        "n_nominal_segments": 5,
+        "fallback_to_all_nominal": false
+      },
+      "CADC0888": {
+        "median": 0.0591636,
+        "scale": 0.40868402520385466,
+        "cadence_s": 5.0,
+        "n_nominal_segments": 140,
+        "fallback_to_all_nominal": false
+      },
+      "CADC0890": {
+        "median": 0.183329,
+        "scale": 0.47063910303928835,
+        "cadence_s": 5.0,
+        "n_nominal_segments": 3,
+        "fallback_to_all_nominal": false
+      },
+      "CADC0892": {
+        "median": 0.0672288,
+        "scale": 0.3742461082283173,
+        "cadence_s": 1.0,
+        "n_nominal_segments": 131,
+        "fallback_to_all_nominal": false
+      },
+      "CADC0894": {
+        "median": 0.00792631,
+        "scale": 0.127939214232765,
+        "cadence_s": 1.0,
+        "n_nominal_segments": 95,
+        "fallback_to_all_nominal": false
+      }
+    }
+  },
+  "fit_index_hash": "8a6c04edcd10032cf4e3f164"
+}

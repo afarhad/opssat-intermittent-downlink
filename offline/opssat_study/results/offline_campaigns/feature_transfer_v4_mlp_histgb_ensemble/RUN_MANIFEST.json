@@ -1,0 +1,126 @@
+{
+  "campaign": "OPS_SAT_FeatureTransfer_V4_Ensemble",
+  "proposed": "ENS_F110_D3_H450",
+  "widths": {
+    "D1": [
+      512
+    ],
+    "D2": [
+      512,
+      256
+    ],
+    "D3": [
+      512,
+      256,
+      96
+    ],
+    "D4": [
+      512,
+      256,
+      128,
+      64
+    ]
+  },
+  "hist_cfg": {
+    "learning_rate": 0.035,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 14,
+    "l2_regularization": 5.0,
+    "early_stopping": false
+  },
+  "mlp": {
+    "epochs_max": 100,
+    "batch": 64,
+    "optimizer": "AdamW(lr=7e-4, wd=1e-3)",
+    "schedule": "CosineAnnealingLR(T_max=100, eta_min=1e-5)",
+    "grad_clip": 1.5,
+    "pos_weight": "clip(n_neg/n_pos, 1, 4)",
+    "early_stopping": "AP on a stratified 1/3 stop split inside the current training set, patience 18; then refit on the whole training set for the chosen number of epochs"
+  },
+  "feature_sets": [
+    "F18",
+    "F27",
+    "F101",
+    "F110"
+  ],
+  "depths": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "trees": [
+    100,
+    250,
+    450,
+    650
+  ],
+  "ensemble": "p = alpha * p_MLP + (1 - alpha) * p_HistGB, alpha = 0.5 (original mean)",
+  "threshold_rules": {
+    "fixed_0.5": "0.5",
+    "original_theta": 0.38876103526787764,
+    "nested_theta": "F1-max on inner OOF (V4 grid 0.05-0.95)",
+    "nested_alpha_theta": "alpha (0..1 step 0.1) and theta chosen jointly on inner OOF"
+  },
+  "nested_selection": "per outer fold and seed, the (features, depth, trees) ensemble and theta with the best inner-OOF F1 is applied to the outer fold (honest estimate of a tuned ensemble)",
+  "comparison": "paired by fold with the V4 FCNN / OpsSatNet / HistGB runs (same folds and seeds)",
+  "official_test": "not used",
+  "protocol": "SECONDARY_segment_disjoint_channel_class_stratified",
+  "seeds": [
+    42,
+    1,
+    7,
+    123,
+    2024
+  ],
+  "epochs_max": 100,
+  "n_train_segments": 1594,
+  "official_test_used": false,
+  "data_sha256": {
+    "dataset.csv": "b524177da6f516d5c9f63c7acbc385341f0ad42046ef20c1bed2d25e51b98f02",
+    "segments.csv": "d5201e9e751eb2a53a0ff7c11567dc4239f594ea4b479b2aa66fe67ddcbcb9ba",
+    "prepared_supervised.npz": "5fd1317e0536dc9180e1990d868e8b791e3c4941125d407b17471fe434544151",
+    "feature_spec.json": "44e757155b06cd202dce375f3a7954b494337f7e53557174ec9565c1c0332a1f",
+    "features.py": "216e1c54e7b9201113cc5f5bfa43b29315d65cf5935e312b5fa01d6a0d5bc05e"
+  },
+  "v4_alignment": {
+    "v4_code_fingerprint": "feb5a7959d16ad0ed24c6e597cf11cb044ca59a242278684cffbb4395ea8c380",
+    "fold_check": "identical to V4 fold_assignments.csv"
+  },
+  "own_code_fingerprint": "c5805814245a156cca0fc30abfd7fa4b4122aef57781337fe09b1981152c8b0d",
+  "smoke": false,
+  "configs": [
+    "MLP_F18_D1",
+    "MLP_F18_D2",
+    "MLP_F18_D3",
+    "MLP_F18_D4",
+    "MLP_F27_D1",
+    "MLP_F27_D2",
+    "MLP_F27_D3",
+    "MLP_F27_D4",
+    "MLP_F101_D1",
+    "MLP_F101_D2",
+    "MLP_F101_D3",
+    "MLP_F101_D4",
+    "MLP_F110_D1",
+    "MLP_F110_D2",
+    "MLP_F110_D3",
+    "MLP_F110_D4",
+    "HGB_F18_H100",
+    "HGB_F18_H250",
+    "HGB_F18_H450",
+    "HGB_F18_H650",
+    "HGB_F27_H100",
+    "HGB_F27_H250",
+    "HGB_F27_H450",
+    "HGB_F27_H650",
+    "HGB_F101_H100",
+    "HGB_F101_H250",
+    "HGB_F101_H450",
+    "HGB_F101_H650",
+    "HGB_F110_H100",
+    "HGB_F110_H250",
+    "HGB_F110_H450",
+    "HGB_F110_H650"
+  ]
+}

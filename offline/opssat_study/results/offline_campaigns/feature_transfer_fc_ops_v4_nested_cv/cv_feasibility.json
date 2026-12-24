@@ -1,0 +1,287 @@
+{
+  "feasibility": {
+    "criteria": {
+      "min_groups": 5,
+      "max_fold_fraction": 0.35,
+      "max_val_fraction_of_positives": 0.5,
+      "both_classes_train_and_val": true
+    },
+    "candidates": {
+      "utc_day_connected": {
+        "n_groups": 13,
+        "largest_group_fraction": 0.5150564617314931,
+        "largest_group_positive_fraction": 0.7601246105919003,
+        "best_max_fold_fraction": 0.5150564617314931,
+        "best_max_val_positive_fraction": 0.7601246105919003,
+        "both_classes_everywhere": true,
+        "feasible": false,
+        "reason": "largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives"
+      },
+      "session_gap_10min": {
+        "n_groups": 96,
+        "largest_group_fraction": 0.5150564617314931,
+        "largest_group_positive_fraction": 0.7601246105919003,
+        "best_max_fold_fraction": 0.5150564617314931,
+        "best_max_val_positive_fraction": 0.7601246105919003,
+        "both_classes_everywhere": true,
+        "feasible": false,
+        "reason": "largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives"
+      },
+      "session_gap_1h": {
+        "n_groups": 33,
+        "largest_group_fraction": 0.5150564617314931,
+        "largest_group_positive_fraction": 0.7601246105919003,
+        "best_max_fold_fraction": 0.5150564617314931,
+        "best_max_val_positive_fraction": 0.7601246105919003,
+        "both_classes_everywhere": true,
+        "feasible": false,
+        "reason": "largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives"
+      },
+      "session_gap_6h": {
+        "n_groups": 11,
+        "largest_group_fraction": 0.5150564617314931,
+        "largest_group_positive_fraction": 0.7601246105919003,
+        "best_max_fold_fraction": 0.5150564617314931,
+        "best_max_val_positive_fraction": 0.7601246105919003,
+        "both_classes_everywhere": true,
+        "feasible": false,
+        "reason": "largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives"
+      }
+    },
+    "utc_day_group_composition": [
+      {
+        "group": "day19144",
+        "n": 821,
+        "anomalies": 244,
+        "channels": 7
+      },
+      {
+        "group": "day19019",
+        "n": 227,
+        "anomalies": 21,
+        "channels": 5
+      },
+      {
+        "group": "day19021",
+        "n": 204,
+        "anomalies": 19,
+        "channels": 6
+      },
+      {
+        "group": "day19020",
+        "n": 114,
+        "anomalies": 11,
+        "channels": 4
+      },
+      {
+        "group": "day18996",
+        "n": 104,
+        "anomalies": 0,
+        "channels": 3
+      },
+      {
+        "group": "day18997",
+        "n": 54,
+        "anomalies": 4,
+        "channels": 3
+      },
+      {
+        "group": "day19018",
+        "n": 32,
+        "anomalies": 11,
+        "channels": 4
+      },
+      {
+        "group": "day19029",
+        "n": 14,
+        "anomalies": 3,
+        "channels": 2
+      },
+      {
+        "group": "day19028",
+        "n": 11,
+        "anomalies": 5,
+        "channels": 2
+      },
+      {
+        "group": "day19033",
+        "n": 6,
+        "anomalies": 1,
+        "channels": 1
+      },
+      {
+        "group": "day19031",
+        "n": 4,
+        "anomalies": 0,
+        "channels": 1
+      },
+      {
+        "group": "day19032",
+        "n": 2,
+        "anomalies": 1,
+        "channels": 1
+      },
+      {
+        "group": "day19034",
+        "n": 1,
+        "anomalies": 1,
+        "channels": 1
+      }
+    ],
+    "decision": "GROUPED_CV_INFEASIBLE",
+    "protocol": "SECONDARY_segment_disjoint_channel_class_stratified",
+    "limitation": "Folds are segment-disjoint but not temporally independent: segments from the same UTC day / continuous observation session (and simultaneous channels) can fall in both training and validation. Results do NOT demonstrate temporal generalisation."
+  },
+  "outer_fold_diagnostics": [
+    {
+      "fold": 0,
+      "n_train": 1275,
+      "n_val": 319,
+      "train_pos": 257,
+      "val_pos": 64,
+      "train_channels": {
+        "CADC0873": 352,
+        "CADC0872": 331,
+        "CADC0888": 150,
+        "CADC0892": 127,
+        "CADC0874": 113,
+        "CADC0884": 97,
+        "CADC0894": 89,
+        "CADC0890": 10,
+        "CADC0886": 6
+      },
+      "val_channels": {
+        "CADC0873": 88,
+        "CADC0872": 83,
+        "CADC0888": 38,
+        "CADC0892": 31,
+        "CADC0874": 29,
+        "CADC0884": 25,
+        "CADC0894": 22,
+        "CADC0890": 2,
+        "CADC0886": 1
+      },
+      "val_channels_missing": []
+    },
+    {
+      "fold": 1,
+      "n_train": 1279,
+      "n_val": 315,
+      "train_pos": 259,
+      "val_pos": 62,
+      "train_channels": {
+        "CADC0873": 352,
+        "CADC0872": 331,
+        "CADC0888": 151,
+        "CADC0892": 127,
+        "CADC0874": 114,
+        "CADC0884": 98,
+        "CADC0894": 89,
+        "CADC0890": 11,
+        "CADC0886": 6
+      },
+      "val_channels": {
+        "CADC0873": 88,
+        "CADC0872": 83,
+        "CADC0888": 37,
+        "CADC0892": 31,
+        "CADC0874": 28,
+        "CADC0884": 24,
+        "CADC0894": 22,
+        "CADC0886": 1,
+        "CADC0890": 1
+      },
+      "val_channels_missing": []
+    },
+    {
+      "fold": 2,
+      "n_train": 1273,
+      "n_val": 321,
+      "train_pos": 256,
+      "val_pos": 65,
+      "train_channels": {
+        "CADC0873": 351,
+        "CADC0872": 331,
+        "CADC0888": 151,
+        "CADC0892": 125,
+        "CADC0874": 114,
+        "CADC0884": 98,
+        "CADC0894": 89,
+        "CADC0890": 9,
+        "CADC0886": 5
+      },
+      "val_channels": {
+        "CADC0873": 89,
+        "CADC0872": 83,
+        "CADC0888": 37,
+        "CADC0892": 33,
+        "CADC0874": 28,
+        "CADC0884": 24,
+        "CADC0894": 22,
+        "CADC0890": 3,
+        "CADC0886": 2
+      },
+      "val_channels_missing": []
+    },
+    {
+      "fold": 3,
+      "n_train": 1274,
+      "n_val": 320,
+      "train_pos": 255,
+      "val_pos": 66,
+      "train_channels": {
+        "CADC0873": 352,
+        "CADC0872": 331,
+        "CADC0888": 150,
+        "CADC0892": 126,
+        "CADC0874": 114,
+        "CADC0884": 98,
+        "CADC0894": 89,
+        "CADC0890": 9,
+        "CADC0886": 5
+      },
+      "val_channels": {
+        "CADC0873": 88,
+        "CADC0872": 83,
+        "CADC0888": 38,
+        "CADC0892": 32,
+        "CADC0874": 28,
+        "CADC0884": 24,
+        "CADC0894": 22,
+        "CADC0890": 3,
+        "CADC0886": 2
+      },
+      "val_channels_missing": []
+    },
+    {
+      "fold": 4,
+      "n_train": 1275,
+      "n_val": 319,
+      "train_pos": 257,
+      "val_pos": 64,
+      "train_channels": {
+        "CADC0873": 353,
+        "CADC0872": 332,
+        "CADC0888": 150,
+        "CADC0892": 127,
+        "CADC0874": 113,
+        "CADC0884": 97,
+        "CADC0894": 88,
+        "CADC0890": 9,
+        "CADC0886": 6
+      },
+      "val_channels": {
+        "CADC0873": 87,
+        "CADC0872": 82,
+        "CADC0888": 38,
+        "CADC0892": 31,
+        "CADC0874": 29,
+        "CADC0884": 25,
+        "CADC0894": 23,
+        "CADC0890": 3,
+        "CADC0886": 1
+      },
+      "val_channels_missing": []
+    }
+  ]
+}

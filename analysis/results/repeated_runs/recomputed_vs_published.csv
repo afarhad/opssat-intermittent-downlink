@@ -1,0 +1,73 @@
+measure,scenario,published,published_hw,recomputed,recomputed_hw,match
+Frames delivered (%),S0,99.96,,99.96293550778356,3.3306690738754696e-14,True
+Frames delivered (%),S1,80.3,0.3,80.32246108228318,0.25780945211120176,True
+Frames delivered (%),S2,50.5,0.4,50.47813194959229,0.40817351482878017,True
+Frames delivered (%),S3,99.96,,99.96293550778356,3.3306690738754696e-14,True
+Units complete,S0,528,,528.0,0.0,True
+Units complete,S1,250.8,,250.8,5.340479881447578,True
+Units complete,S2,99.9,,99.9,6.294869798340343,True
+Units complete,S3,528,,528.0,0.0,True
+Units partial,S0,0,,0.0,0.0,True
+Units partial,S1,247.5,,247.5,4.228748379002781,True
+Units partial,S2,324.4,,324.4,4.5268271358579,True
+Units partial,S3,0,,0.0,0.0,True
+Units <4 samples,S0,0,,0.0,0.0,True
+Units <4 samples,S1,1.2,,1.2,0.6573676311525134,True
+Units <4 samples,S2,2.4,,2.4,0.9656582238902276,True
+Units <4 samples,S3,0,,0.0,0.0,True
+Units missing,S0,1,,1.0,0.0,True
+Units missing,S1,29.5,,29.5,3.7132773703774227,True
+Units missing,S2,102.3,,102.3,2.92140565466687,True
+Units missing,S3,1,,1.0,0.0,True
+"F1, complete units",S0,0.969,,0.9688888888888889,0.0,True
+"F1, complete units",S1,0.975,0.01,0.9746276409635648,0.009683778866544479,True
+"F1, complete units",S2,0.97,0.024,0.9695284936717161,0.023710423590130647,True
+"F1, complete units",S3,0.969,,0.9688888888888889,0.0,True
+"Precision, partial units",S0,--,,,,True
+"Precision, partial units",S1,0.439,0.011,0.43902715728482944,0.01123733215149575,True
+"Precision, partial units",S2,0.353,0.01,0.35268220466554834,0.009907805048198604,True
+"Precision, partial units",S3,--,,,,True
+"F1, partial also classified",S0,0.969,,0.9688888888888889,0.0,True
+"F1, partial also classified",S1,0.686,0.008,0.6861411567291614,0.008199779249255634,True
+"F1, partial also classified",S2,0.536,0.011,0.5356640828835562,0.010594680546225255,True
+"F1, partial also classified",S3,0.969,,0.9688888888888889,0.0,True
+"Recall, complete only",S0,0.965,,0.9646017699115044,0.0,True
+"Recall, complete only",S1,0.304,0.021,0.30442477876106194,0.021144135455480773,True
+"Recall, complete only",S2,0.085,0.017,0.08495575221238938,0.016669223544644785,True
+"Recall, complete only",S3,0.965,,0.9646017699115044,0.0,True
+"Recall, partial also",S0,0.965,,0.9646017699115044,0.0,True
+"Recall, partial also",S1,0.933,0.005,0.9327433628318584,0.005338423983136553,True
+"Recall, partial also",S2,0.832,0.016,0.831858407079646,0.016070784323657827,True
+"Recall, partial also",S3,0.965,,0.9646017699115044,0.0,True
+Latency median (h),S0,1.35,,1.3483215995881945,0.0,True
+Latency median (h),S1,1.35,,1.3535846518548056,0.007973772675404436,True
+Latency median (h),S2,1.39,,1.386083810376139,0.017546748160612725,True
+Latency median (h),S3,3.9,,3.896629833015139,1.5158245029548803e-15,True
+Latency p95 (h),S0,6.09,,6.093923516281847,4.772358200474021e-09,True
+Latency p95 (h),S1,6.18,,6.1773388512083445,0.014554926872590133,True
+Latency p95 (h),S2,6.22,,6.2242508248952255,0.027750951925790003,True
+Latency p95 (h),S3,7.78,,7.78057296241218,0.0,True
+"Stale label, AO (%)",S0,56.8,,56.75728294979141,4.271041909031936e-06,True
+"Stale label, AO (%)",S1,64.5,1.7,64.53223488116525,1.6734914665743172,True
+"Stale label, AO (%)",S2,62.8,4.2,62.76299862534762,4.208469897068179,True
+"Stale label, AO (%)",S3,64.9,,64.88181926182786,4.2710419201341665e-06,True
+"Unexpected silence, CA (%)",S0,0,,0.0,0.0,True
+"Unexpected silence, CA (%)",S1,0.65,0.1,0.6544976226274833,0.10185972713012198,True
+"Unexpected silence, CA (%)",S2,1.39,0.33,1.3891344262274887,0.33349367726101237,True
+"Unexpected silence, CA (%)",S3,0.67,,0.6695269587079496,0.0,True
+"Anomaly as nominal, AO (ch-h)",S0,8.61,,8.606627880795832,0.0,True
+"Anomaly as nominal, AO (ch-h)",S1,8.77,0.92,8.768912983377055,0.9229827747681147,True
+"Anomaly as nominal, AO (ch-h)",S2,8.36,0.94,8.361078550055085,0.9441757688765922,True
+"Anomaly as nominal, AO (ch-h)",S3,6.34,,6.337685579773056,0.0,True
+"Anomaly as nominal, CA (ch-h)",S0,1.14,,1.1437924635955556,0.0,True
+"Anomaly as nominal, CA (ch-h)",S1,0.58,0.15,0.5772441498524168,0.14543366784025424,True
+"Anomaly as nominal, CA (ch-h)",S2,0.38,0.13,0.3812220656678611,0.13127993164865134,True
+"Anomaly as nominal, CA (ch-h)",S3,0.36,,0.36249671765694447,0.0,True
+"Nominal as anomalous, AO (ch-h)",S0,2.06,,2.057330662701389,0.0,True
+"Nominal as anomalous, AO (ch-h)",S1,1.01,0.48,1.0112190576533613,0.4817131518820925,True
+"Nominal as anomalous, AO (ch-h)",S2,1.46,1.13,1.457818034448861,1.13246986548362,True
+"Nominal as anomalous, AO (ch-h)",S3,5.31,,5.305678549088055,0.0,True
+"Nominal as anomalous, CA (ch-h)",S0,0.26,,0.2568729958330556,0.0,True
+"Nominal as anomalous, CA (ch-h)",S1,0.18,0.1,0.1793539089543333,0.09988793921034402,True
+"Nominal as anomalous, CA (ch-h)",S2,0.12,0.13,0.11778249986852778,0.1290241126638982,True
+"Nominal as anomalous, CA (ch-h)",S3,0.26,,0.2559785612530556,0.0,True

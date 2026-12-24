@@ -1,0 +1,67 @@
+{
+ "protocol": {
+  "tool": "AutoGluon-Tabular",
+  "autogluon_version": "1.6.3",
+  "presets": "best_quality",
+  "num_bag_folds": 8,
+  "num_stack_levels": 1,
+  "dynamic_stacking": false,
+  "time_limit_s_per_level": 3600,
+  "eval_metric": "log_loss",
+  "num_gpus": 0,
+  "excluded_model_types": [],
+  "portfolio_configs_per_level": {
+   "NN_TORCH": 21,
+   "GBM": 16,
+   "CAT": 20,
+   "XGB": 10,
+   "FASTAI": 23,
+   "RF": 10,
+   "XT": 10
+  },
+  "features": "F101",
+  "sample_weight": null,
+  "seed_control": "ag_args_ensemble.model_random_seed = run seed (AutoGluon fixes its bagging splits)",
+  "levels": "per outer fold: outer + 3 inner levels, the study's folds and fold-local features",
+  "theta_rule": "F1-max on pooled inner OOF predictions, grid 0.05..0.95 step 0.01, ties -> closest to 0.5 then smaller; applied to the outer fold",
+  "secondary": [
+   "theta = 0.5",
+   "PR-AUC"
+  ],
+  "comparison": "paired over the 5 outer folds, 95% t-interval",
+  "hyperparameters": "best_quality zero-shot portfolio",
+  "export_sha256": "e4944f88738e1b06361d8647ec96ea48bfb7ab9e64919f787c85647d40488f65",
+  "official_test_used": false
+ },
+ "protocol_sha256": "b948fc9efa43c4c7fb0bce82f496c957dc0f111214626d673b7ae6f194df3615",
+ "seeds": [
+  42
+ ],
+ "folds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "smoke": false,
+ "num_cpus": "auto",
+ "torch_available": true,
+ "package_versions": {
+  "autogluon.tabular": "1.6.3",
+  "torch": "2.13.0+cpu",
+  "fastai": "2.8.7",
+  "lightgbm": "4.7.0",
+  "catboost": "1.2.10",
+  "xgboost": null,
+  "scikit-learn": "1.9.1",
+  "numpy": "2.5.5",
+  "pandas": "2.3.3",
+  "ray": "2.58.2"
+ },
+ "code_sha256": {
+  "ag_export.py": "8f1b97ad713e90e29360dcbf0124dd125de5b84735bef719a9ab9d720880d1eb",
+  "ag_cv.py": "0d34866152137409a1fd55908a617509ffebff023125045535f34e8abf66e0ba"
+ },
+ "not_reported_in_paper": true
+}

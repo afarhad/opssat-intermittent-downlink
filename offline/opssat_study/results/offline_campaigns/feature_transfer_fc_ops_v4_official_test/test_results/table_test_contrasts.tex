@@ -1,0 +1,12 @@
+\begin{tabular}{llccc}
+\toprule
+Contrast & Metric & $\Delta$ & 95\% CI & Seeds \\
+\midrule
+FCNN\_110 -- FCNN\_18 & f1 & -0.002 & [-0.031, +0.028] & 2/5 \\
+OPS\_110 -- OPS\_raw & pr-auc & +0.010 & [+0.001, +0.024] & 5/5 \\
+HistGB\_110 -- HistGB\_18 & pr-auc & +0.018 & [+0.003, +0.037] & 5/5 \\
+FCNN\_110 -- HistGB\_110 & f1 & -0.020 & [-0.054, +0.015] & 0/5 \\
+OPS\_110 -- FCNN\_110 & pr-auc & +0.007 & [-0.001, +0.017] & 4/5 \\
+OPS\_110\_noBoth -- OPS\_110 & pr-auc & -0.001 & [-0.005, +0.003] & 2/5 \\
+\bottomrule
+\end{tabular}

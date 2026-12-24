@@ -1,0 +1,13 @@
+# AutoGluon comparison environment (this package only; the original python/.venv and the GPU setup are not touched).
+# Exact versions of everything installed: requirements.lock.txt
+#
+#   uv venv -p /usr/bin/python3.12 .venv
+#   VIRTUAL_ENV=.venv uv pip install --index-url https://download.pytorch.org/whl/cpu torch==2.13.0 torchvision==0.28.0
+#   VIRTUAL_ENV=.venv uv pip install -r requirements.txt
+#
+# PyTorch comes first and from the CPU index, so no CUDA libraries enter this environment and the PyPI torchvision
+# (built for the CUDA torch) is not used: AutoGluon's neural networks run on CPU, like every other model here.
+autogluon.tabular[lightgbm,catboost,xgboost,fastai]==1.6.3
+autogluon.core[ray]==1.6.3
+torch==2.13.0
+torchvision==0.28.0

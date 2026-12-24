@@ -1,0 +1,70 @@
+{
+  "horizon_ms": 42000000,
+  "scenarios": {
+    "S0": {
+      "gatewayPhyErrorRate": 0.0,
+      "txOutagesMs": ""
+    },
+    "S1": {
+      "gatewayPhyErrorRate": 0.2,
+      "txOutagesMs": ""
+    },
+    "S2": {
+      "gatewayPhyErrorRate": 0.5,
+      "txOutagesMs": ""
+    },
+    "S3": {
+      "gatewayPhyErrorRate": 0.0,
+      "txOutagesMs": "11500000-11900000"
+    }
+  },
+  "fixed": {
+    "samplesPerFrame": 32,
+    "txIntervalMs": 20,
+    "storeCapacity": 50000,
+    "tauSeconds": 1800,
+    "graceSeconds": 120,
+    "beamSet": "all",
+    "partialUnits": "withhold"
+  },
+  "seeds": {
+    "S0": [
+      1,
+      2,
+      3
+    ],
+    "S1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "S2": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "S3": [
+      1,
+      2,
+      3
+    ]
+  },
+  "source": "online/ns3_histgb/configs/replay_source.csv",
+  "bundle": "online/ns3_histgb/bundle",
+  "smoke": false,
+  "started": "2026-11-19T10:38:54"
+}

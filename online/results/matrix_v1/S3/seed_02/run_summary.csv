@@ -1,0 +1,2 @@
+source_rows,samples_acquired,frames_formed,frames_store_overflow,frames_sent,frames_left_onboard,frames_valid_rx,frames_invalid_rx,frames_duplicate,frames_late,units_classified,units_insufficient,wall_seconds
+78315,78315,2698,0,2698,0,2697,0,0,0,528,0,3027.15

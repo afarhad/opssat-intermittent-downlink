@@ -1,0 +1,23 @@
+\begin{table}[t]\centering\small
+\caption{Model complexity. FLOPs = 2$\times$(dense+conv MACs), batch 1, lower bound (normalisation, activations, attention weighting excluded). Host latencies are not MCU latencies.}
+\begin{tabular}{lrrrr}\toprule
+Model & Params & MACs & CPU ms (p50) & Train s\\\midrule
+FCNN\_18 & 11,137 & 10,560 & 0.022 & 1.2\\
+FCNN\_27 & 12,289 & 11,712 & 0.022 & 1.1\\
+FCNN\_101 & 21,761 & 21,184 & 0.022 & 1.1\\
+FCNN\_110 & 22,913 & 22,336 & 0.022 & 1.1\\
+FCNN\_110\_depth4 & 72,641 & 71,200 & 0.043 & 1.4\\
+OPS\_raw & 257,746 & 63,168,576 & 1.496 & 4.0\\
+OPS\_101 & 268,498 & 63,179,136 & 1.497 & 4.1\\
+OPS\_110 & 269,074 & 63,179,712 & 1.490 & 4.1\\
+OPS\_18 & 263,186 & 63,173,824 & 1.496 & 4.1\\
+OPS\_110\_drop\_spectral & 268,818 & 63,179,456 & 1.497 & 4.1\\
+OPS\_110\_shuffled & 269,074 & 63,179,712 & 1.499 & 4.1\\
+OPS\_110\_noFiLM & 268,114 & 63,179,712 & 1.453 & 3.9\\
+OPS\_110\_noAttention & 260,753 & 61,066,176 & 1.412 & 3.9\\
+OPS\_110\_noBoth & 259,793 & 61,066,176 & 1.371 & 3.6\\
+HistGB\_18 & -- & -- & 1.513 & 0.2\\
+HistGB\_101 & -- & -- & 1.530 & 0.3\\
+HistGB\_110 & -- & -- & 1.519 & 0.3\\
+HistGB\_110\_it650 & -- & -- & 2.179 & 0.4\\
+\bottomrule\end{tabular}\label{tab:v4_complexity}\end{table}

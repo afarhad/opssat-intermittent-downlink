@@ -1,0 +1,14 @@
+{
+ "source": "board",
+ "precision": "float",
+ "split": "train",
+ "segments": 1594,
+ "clock_hz": 48000000,
+ "firmware_sha256": "35d9269f6056ff1b5f06fadb68c34b1177eb9bc91b145f155e3460c791f8fc05",
+ "flash_bytes": 62100,
+ "static_ram_bytes": 19224,
+ "model_bytes": 48640,
+ "work_bytes": 12480,
+ "input_bytes": 6240,
+ "started": "2026-12-24T16:52:32"
+}

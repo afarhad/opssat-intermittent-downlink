@@ -1,0 +1,11 @@
+{
+  "fingerprint": "6a84edbb9bd2a0d9b14d609db8b924e2a68204a91f73414dcd77dadea08315bc",
+  "sha": "232bd8366bc6458af126b66a5a2bb315f27feedffa8cbd3253e56e49025d9b65",
+  "seconds": 1.123670123051852,
+  "rounds": [
+    430,
+    282,
+    624,
+    592
+  ]
+}

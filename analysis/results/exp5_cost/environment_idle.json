@@ -1,0 +1,42 @@
+{
+ "order": "block",
+ "cpu": "AMD Ryzen 7 9800X3D 8-Core Processor",
+ "threads": 1,
+ "batch": 1,
+ "warmup_calls_per_model": 200,
+ "repeats": 3,
+ "segments": 1594,
+ "load_average_start": [
+  6.47119140625,
+  8.62353515625,
+  12.9658203125
+ ],
+ "load_average_end": [
+  5.15380859375,
+  8.138671875,
+  12.689453125
+ ],
+ "python": "3.12.3",
+ "numpy": "1.26.4",
+ "torch": "2.10.0+cu128",
+ "sklearn": "1.5.2",
+ "xgboost": "3.4.1",
+ "agreement": {
+  "HistGB": {
+   "decisions_differing": 0,
+   "max_abs_probability_diff": 0.0
+  },
+  "XGBoost": {
+   "decisions_differing": 0,
+   "max_abs_probability_diff": 0.0
+  },
+  "FCNN": {
+   "decisions_differing": 3,
+   "max_abs_probability_diff": 0.4592225104570389
+  },
+  "OpsSatNet": {
+   "decisions_differing": 0,
+   "max_abs_probability_diff": 3.5762786865234375e-07
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "campaign": "OPS_SAT_Ensemble_SeedReplication",
+  "smoke": false,
+  "seeds": [
+    42,
+    1,
+    7,
+    123,
+    2024
+  ],
+  "epochs": 100,
+  "batch": 64,
+  "max_train": 0,
+  "device": "cuda",
+  "protocol_sha256": "a99d463dea0afa3e7341b57a7ae63de8719d643134c3688dd1373cb98238c941",
+  "inputs": {
+    "prepared_supervised.npz": "5fd1317e0536dc9180e1990d868e8b791e3c4941125d407b17471fe434544151",
+    "feature_spec.json": "44e757155b06cd202dce375f3a7954b494337f7e53557174ec9565c1c0332a1f",
+    "tab_scaler.joblib": "404a8b4ed6dbb5f089ccd355c106ca109125600803b964aed75139b5e2a397b7",
+    "locked_selection.json": "b49e1a364e0c249af67de8d90eb112fffa030ec53130fc1037852ca44ac1ae24"
+  },
+  "sota_code": {
+    "train.py": "a71c6c086da154b1e08e32b710b7d9d350d0f536f4bfaccbd33b9387477a391d",
+    "models.py": "2f2ab53334646c5a5f2b43b3c20d09a0fa6f66283c66a524ab407795bfb11a8f",
+    "evaluate.py": "60b1ac79924825780509bcc1b0bc6b386ed2b989b16f8057478d1eef4d75d3d2",
+    "features.py": "216e1c54e7b9201113cc5f5bfa43b29315d65cf5935e312b5fa01d6a0d5bc05e"
+  },
+  "own_code": {
+    "rep_core.py": "ce605a54eddb9604a5320e7af9c6d43126367fa1949afb81d3850604dd8a6c00",
+    "rep_train.py": "45a1a55e5ab62a0dc3d3ce27f8fff7c53ca3f139918db5cffdf3cd220bb09f91",
+    "rep_evaluate.py": "c78beaf53c99c2441170a51fe222ac868471fbbf3df9d3e929726c57a97f5b84"
+  },
+  "official_test_used": false
+}

@@ -1,0 +1,24 @@
+{
+  "n_units": 529,
+  "n_samples": 78315,
+  "n_anomalous_units": 113,
+  "start_s": 120.0,
+  "gap_s": 10.0,
+  "spacecraft": 1,
+  "last_acquisition_s": 34289.0,
+  "per_channel_last_acquisition_s": {
+    "CADC0872": 30783.0,
+    "CADC0873": 34289.0,
+    "CADC0874": 25749.0,
+    "CADC0884": 13744.0,
+    "CADC0886": 790.0,
+    "CADC0888": 14681.0,
+    "CADC0890": 545.0,
+    "CADC0892": 14698.0,
+    "CADC0894": 12173.0
+  },
+  "source_sha256": "fb2c5a59499690f7aa40ec433436b8b9b271781df29e0c3cf7ce1aee767e0f95",
+  "truth_sha256": "88f4a4f6cc83734a79caf3e9587c672ba276cb27e5b05545995da9dcef67e3df",
+  "segment_samples_sha256": "c889c1bf28a63d601f576fb710eb5907bff8dcbc20461a0b1a52a6753cd45c96",
+  "note": "replay_source.csv carries no labels or benchmark ids; replay_truth.csv is evaluator-only"
+}

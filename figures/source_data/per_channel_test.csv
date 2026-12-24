@@ -1,0 +1,28 @@
+model,channel,n_segments,n_anomalies,f1,fp,fn
+"FCNN, 18 statistics",CADC0872,132,32,0.9568269230769232,1.8,1.0
+"FCNN, 18 statistics",CADC0873,153,31,0.948065268065268,3.4,0.0
+"FCNN, 18 statistics",CADC0874,52,23,0.9868557919621748,0.2,0.4
+"FCNN, 18 statistics",CADC0884,36,0,0.0,0.0,0.0
+"FCNN, 18 statistics",CADC0886,4,1,1.0,0.0,0.0
+"FCNN, 18 statistics",CADC0888,64,12,0.9739130434782608,0.0,0.6
+"FCNN, 18 statistics",CADC0890,2,2,1.0,0.0,0.0
+"FCNN, 18 statistics",CADC0892,53,7,0.8172204266321913,1.8,1.0
+"FCNN, 18 statistics",CADC0894,33,5,0.6787878787878787,2.8,1.0
+"OpsSatNet, raw signal",CADC0872,132,32,0.9658638583638584,1.2,1.0
+"OpsSatNet, raw signal",CADC0873,153,31,0.98422131147541,0.8,0.2
+"OpsSatNet, raw signal",CADC0874,52,23,0.955740008783487,0.6,1.4
+"OpsSatNet, raw signal",CADC0884,36,0,0.0,0.0,0.0
+"OpsSatNet, raw signal",CADC0886,4,1,1.0,0.0,0.0
+"OpsSatNet, raw signal",CADC0888,64,12,0.9405797101449276,0.4,1.0
+"OpsSatNet, raw signal",CADC0890,2,2,1.0,0.0,0.0
+"OpsSatNet, raw signal",CADC0892,53,7,0.9160439560439562,0.8,0.4
+"OpsSatNet, raw signal",CADC0894,33,5,0.78,0.6,1.4
+HistGB (proposed),CADC0872,132,32,0.96875,1.0,1.0
+HistGB (proposed),CADC0873,153,31,1.0,0.0,0.0
+HistGB (proposed),CADC0874,52,23,0.9777777777777777,0.0,1.0
+HistGB (proposed),CADC0884,36,0,,0.0,0.0
+HistGB (proposed),CADC0886,4,1,1.0,0.0,0.0
+HistGB (proposed),CADC0888,64,12,0.9565217391304348,0.0,1.0
+HistGB (proposed),CADC0890,2,2,1.0,0.0,0.0
+HistGB (proposed),CADC0892,53,7,0.9333333333333333,1.0,0.0
+HistGB (proposed),CADC0894,33,5,0.8,1.0,1.0

@@ -1,0 +1,23 @@
+\begin{table}[t]\centering\small
+\caption{OPS-SAT V4 training-only 5-fold CV (segment-disjoint, channel/class-stratified; 5 paired seeds; threshold 0.5). Mean $\pm$ SD over folds of seed-averaged scores. Development estimates of reconstructed, preselected architectures, not official-test results.}
+\begin{tabular}{lrrrrr}\toprule
+Model & F1 & PR-AUC & ROC-AUC & MCC & Runs\\\midrule
+FCNN\_18 & 0.864$\pm$0.006 & 0.950$\pm$0.015 & 0.976 & 0.830 & 25/25\\
+FCNN\_27 & 0.877$\pm$0.007 & 0.955$\pm$0.013 & 0.978 & 0.846 & 25/25\\
+FCNN\_101 & 0.906$\pm$0.013 & 0.969$\pm$0.013 & 0.982 & 0.882 & 25/25\\
+FCNN\_110 & 0.916$\pm$0.018 & 0.970$\pm$0.015 & 0.981 & 0.895 & 25/25\\
+FCNN\_110\_depth4 & 0.920$\pm$0.015 & 0.970$\pm$0.015 & 0.980 & 0.900 & 25/25\\
+OPS\_raw & 0.925$\pm$0.030 & 0.964$\pm$0.021 & 0.980 & 0.907 & 25/25\\
+OPS\_101 & 0.937$\pm$0.011 & 0.977$\pm$0.011 & 0.990 & 0.922 & 25/25\\
+OPS\_110 & 0.941$\pm$0.015 & 0.978$\pm$0.013 & 0.990 & 0.927 & 25/25\\
+OPS\_18 & 0.930$\pm$0.028 & 0.967$\pm$0.018 & 0.980 & 0.913 & 25/25\\
+OPS\_110\_drop\_spectral & 0.939$\pm$0.017 & 0.977$\pm$0.011 & 0.989 & 0.925 & 25/25\\
+OPS\_110\_shuffled & 0.922$\pm$0.027 & 0.965$\pm$0.019 & 0.979 & 0.905 & 25/25\\
+OPS\_110\_noFiLM & 0.944$\pm$0.015 & 0.978$\pm$0.012 & 0.989 & 0.931 & 25/25\\
+OPS\_110\_noAttention & 0.934$\pm$0.015 & 0.978$\pm$0.010 & 0.989 & 0.918 & 25/25\\
+OPS\_110\_noBoth & 0.939$\pm$0.020 & 0.979$\pm$0.011 & 0.990 & 0.925 & 25/25\\
+HistGB\_18 & 0.897$\pm$0.028 & 0.956$\pm$0.018 & 0.979 & 0.876 & 25/25\\
+HistGB\_101 & 0.926$\pm$0.019 & 0.973$\pm$0.013 & 0.988 & 0.909 & 25/25\\
+HistGB\_110 & 0.926$\pm$0.019 & 0.972$\pm$0.013 & 0.987 & 0.909 & 25/25\\
+HistGB\_110\_it650 & 0.926$\pm$0.019 & 0.973$\pm$0.013 & 0.988 & 0.909 & 25/25\\
+\bottomrule\end{tabular}\label{tab:v4_cv}\end{table}

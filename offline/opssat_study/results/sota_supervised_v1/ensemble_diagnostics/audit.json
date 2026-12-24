@@ -1,0 +1,23 @@
+{
+  "source": "saved OPS-SAT development-validation predictions only",
+  "n": 319,
+  "anomalous": 65,
+  "models_loaded": [
+    "extratrees",
+    "fcnn18",
+    "fusion",
+    "fusion_transformer",
+    "histgb",
+    "mlp"
+  ],
+  "combination_models": [
+    "extratrees",
+    "mlp",
+    "histgb",
+    "fusion_transformer"
+  ],
+  "selection_warning": "F1 thresholds are optimized on the same validation data; screening scores are optimistic. Do not use these to claim state of the art.",
+  "official_test_accessed": false,
+  "model_training_performed": false,
+  "selection_locked": false
+}

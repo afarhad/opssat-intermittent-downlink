@@ -1,0 +1,75 @@
+{
+  "formula": "scale=max((Q3-Q1)/1.349,1e-9); z=clip((v-median)/scale,-50,50)",
+  "fitted_on": "nominal segments of the fitting subset only",
+  "n_fit_segments": 849,
+  "n_nominal_used": 679,
+  "fit_index_hash": "1586ba0c67af76077ce42198",
+  "channels": {
+    "CADC0872": {
+      "median": 7.382075000000001e-07,
+      "scale": 2.5587083024462567e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 168,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0873": {
+      "median": -5.121475e-07,
+      "scale": 2.5046071163825054e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 195,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0874": {
+      "median": 5.578114999999999e-06,
+      "scale": 2.582281319495923e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 51,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0884": {
+      "median": 0.43028,
+      "scale": 0.532301037805782,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 65,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0886": {
+      "median": 0.00917025,
+      "scale": 0.3023606375092661,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 3,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0888": {
+      "median": 0.0643151,
+      "scale": 0.4387086730911786,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 74,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0890": {
+      "median": 0.20567400000000002,
+      "scale": 0.4871674388435879,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 2,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0892": {
+      "median": 0.0780058,
+      "scale": 0.3856745737583395,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 70,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0894": {
+      "median": 0.00528418,
+      "scale": 0.10019051148999258,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 51,
+      "fallback_to_all_nominal": false
+    }
+  },
+  "fold": 0,
+  "inner": 0,
+  "val_index_hash": "3243f28d7497f77ffcc96a8e"
+}

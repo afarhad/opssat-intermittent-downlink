@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "CUDA available (or --allow-cpu)",
+      "status": "PASS",
+      "detail": "NVIDIA GeForce RTX 5070"
+    },
+    {
+      "check": "V4 code identical to the code that produced the V4 CV results",
+      "status": "PASS",
+      "detail": "feb5a7959d16ad0e"
+    },
+    {
+      "check": "input SHA-256 match",
+      "status": "PASS",
+      "detail": "all match"
+    },
+    {
+      "check": "pre-declared models exist in V4",
+      "status": "PASS",
+      "detail": "7 models"
+    },
+    {
+      "check": "V4 out-of-fold predictions for every model/seed",
+      "status": "PASS",
+      "detail": "35 files"
+    },
+    {
+      "check": "official-test features computable (no labels read)",
+      "status": "PASS",
+      "detail": "529 test segments, features (529, 110), labels NOT read"
+    },
+    {
+      "check": "official test not yet evaluated in the results folder",
+      "status": "PASS",
+      "detail": "not evaluated"
+    }
+  ],
+  "time": "2026-11-18T14:04:00"
+}

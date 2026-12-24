@@ -1,0 +1,4 @@
+reference,input,protocol,reference_f1,reference_sd,reference_runs,ours_f1_mean,ours_f1_sd,difference,welch_t,welch_df,welch_p_two_sided,seeds_above_reference
+"OpsSatNet-base (Sensors 2026, Table 3)",raw signal,"1,594 training segments, 60 epochs, θ = 0.5",0.96,0.009,5,0.9507269435916837,0.009682924857049744,-0.009273056408316216,-1.5685128692877286,7.957583239659171,0.15559965616136925,
+"OpsSatNet-tiny (Sensors 2026, Table 3)",raw signal,"1,594 training segments, 60 epochs, θ = 0.5",0.952,0.01,5,0.9507269435916837,0.009682924857049744,-0.0012730564083162088,-0.20450393524400448,7.991708761817856,0.8430718830836499,
+"FCNN (Sci. Data 2025, Table 2)",18 features,single run,0.946,,1,0.9507269435916837,0.009682924857049744,0.0047269435916837965,,,,

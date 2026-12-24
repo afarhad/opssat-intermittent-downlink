@@ -1,0 +1,74 @@
+{
+  "formula": "scale=max((Q3-Q1)/1.349,1e-9); z=clip((v-median)/scale,-50,50)",
+  "fitted_on": "nominal segments of the fitting subset only",
+  "n_fit_segments": 849,
+  "n_nominal_used": 677,
+  "fit_index_hash": "ea94272f87a12adbb432fe5d",
+  "channels": {
+    "CADC0872": {
+      "median": -1.30438e-07,
+      "scale": 2.7216308376575243e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 168,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0873": {
+      "median": -1.07602e-06,
+      "scale": 2.598956634544107e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 195,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0874": {
+      "median": 5.947495e-06,
+      "scale": 2.656182357301705e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 51,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0884": {
+      "median": 0.397309,
+      "scale": 0.5459172720533728,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 65,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0886": {
+      "median": 0.00917025,
+      "scale": 0.27118421052631575,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 3,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0888": {
+      "median": 0.0694683,
+      "scale": 0.42048702742772426,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 74,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0890": {
+      "median": 0.2127515,
+      "scale": 0.46768000370644924,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 1,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0892": {
+      "median": 0.0618433,
+      "scale": 0.3629140103780578,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 69,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0894": {
+      "median": 0.0105685,
+      "scale": 0.127939214232765,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 51,
+      "fallback_to_all_nominal": false
+    }
+  },
+  "tag": "fold2_outer_stop",
+  "val_index_hash": "012b0e61cabcd984dcfecec3"
+}

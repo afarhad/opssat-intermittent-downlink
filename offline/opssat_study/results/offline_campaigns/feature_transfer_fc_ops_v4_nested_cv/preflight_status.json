@@ -1,0 +1,212 @@
+{
+  "status": "PASS",
+  "time": "2026-11-18T10:50:50",
+  "data_sha256": {
+    "dataset.csv": "b524177da6f516d5c9f63c7acbc385341f0ad42046ef20c1bed2d25e51b98f02",
+    "segments.csv": "d5201e9e751eb2a53a0ff7c11567dc4239f594ea4b479b2aa66fe67ddcbcb9ba",
+    "prepared_supervised.npz": "5fd1317e0536dc9180e1990d868e8b791e3c4941125d407b17471fe434544151",
+    "feature_spec.json": "44e757155b06cd202dce375f3a7954b494337f7e53557174ec9565c1c0332a1f",
+    "features.py": "216e1c54e7b9201113cc5f5bfa43b29315d65cf5935e312b5fa01d6a0d5bc05e"
+  },
+  "code_fingerprint": "feb5a7959d16ad0ed24c6e597cf11cb044ca59a242278684cffbb4395ea8c380",
+  "checks": [
+    {
+      "check": "python_environment",
+      "status": "PASS",
+      "detail": "python 3.12.3 torch 2.10.0+cu128 sklearn 1.5.2 cuda=True gpu=NVIDIA GeForce RTX 5070"
+    },
+    {
+      "check": "input_discovery",
+      "status": "PASS",
+      "detail": "data_dir=datasets/OPSSAT-AD-v2/original (identical copies: ['opssat_study/data'])"
+    },
+    {
+      "check": "sha256_inputs",
+      "status": "PASS",
+      "detail": "all match"
+    },
+    {
+      "check": "feature_spec_110",
+      "status": "PASS",
+      "detail": "110 names (18+83+9); spectral indices [95, 96, 97, 98]"
+    },
+    {
+      "check": "training_only_load",
+      "status": "PASS",
+      "detail": "train=1594 (nominal 1273, anomalous 321), official test=529 excluded; train raw samples=225178, total raw rows=303493; 0.6s"
+    },
+    {
+      "check": "npz_split_encoding",
+      "status": "PASS",
+      "detail": "split values {'test': 529, 'train': 1275, 'val': 319}; official test code 'test', train codes ['train', 'val']"
+    },
+    {
+      "check": "feature_contract_reproduction",
+      "status": "PASS",
+      "detail": "max|diff|=0, max rel=0 (worst feature 0:mean); published-18 and one-hot exact; v1 calibration refit from 1275 'train'-coded rows"
+    },
+    {
+      "check": "grouping_feasibility",
+      "status": "PASS",
+      "detail": "DECISION GROUPED_CV_INFEASIBLE -> SECONDARY_segment_disjoint_channel_class_stratified\n      utc_day_connected: groups=13, largest=0.515, feasible=False (largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives)\n      session_gap_10min: groups=96, largest=0.515, feasible=False (largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives)\n      session_gap_1h: groups=33, largest=0.515, feasible=False (largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives)\n      session_gap_6h: groups=11, largest=0.515, feasible=False (largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives)"
+    },
+    {
+      "check": "outer_and_inner_folds",
+      "status": "PASS",
+      "detail": "fold0: train 1275 (257 anom) / val 319 (64 anom); val missing channels []\n      fold1: train 1279 (259 anom) / val 315 (62 anom); val missing channels []\n      fold2: train 1273 (256 anom) / val 321 (65 anom); val missing channels []\n      fold3: train 1274 (255 anom) / val 320 (66 anom); val missing channels []\n      fold4: train 1275 (257 anom) / val 319 (64 anom); val missing channels []\n      inner 3-fold partitions of every outer-training subset: validated"
+    },
+    {
+      "check": "fold_local_nominal_calibration",
+      "status": "PASS",
+      "detail": "fold0 uses 1018 nominal fit segments only; invariant to anomalous/validation values: True; differs from all-train calibration: True; channels using fallback: []"
+    },
+    {
+      "check": "raw_waveform_preprocessing",
+      "status": "PASS",
+      "detail": "shape (1594, 256), finite, per-segment mean~0 (max |mean| 1.19e-07); sensor types [996, 598]"
+    },
+    {
+      "check": "model_shapes",
+      "status": "PASS",
+      "detail": "14 neural configs -> finite logits shape (B,)"
+    },
+    {
+      "check": "results_directory_isolation",
+      "status": "PASS",
+      "detail": "results -> opssat_study/results/offline_campaigns/feature_transfer_fc_ops_v4_nested_cv (separate from V3/V4/V5 campaign directories)"
+    }
+  ],
+  "grouping": {
+    "criteria": {
+      "min_groups": 5,
+      "max_fold_fraction": 0.35,
+      "max_val_fraction_of_positives": 0.5,
+      "both_classes_train_and_val": true
+    },
+    "candidates": {
+      "utc_day_connected": {
+        "n_groups": 13,
+        "largest_group_fraction": 0.5150564617314931,
+        "largest_group_positive_fraction": 0.7601246105919003,
+        "best_max_fold_fraction": 0.5150564617314931,
+        "best_max_val_positive_fraction": 0.7601246105919003,
+        "both_classes_everywhere": true,
+        "feasible": false,
+        "reason": "largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives"
+      },
+      "session_gap_10min": {
+        "n_groups": 96,
+        "largest_group_fraction": 0.5150564617314931,
+        "largest_group_positive_fraction": 0.7601246105919003,
+        "best_max_fold_fraction": 0.5150564617314931,
+        "best_max_val_positive_fraction": 0.7601246105919003,
+        "both_classes_everywhere": true,
+        "feasible": false,
+        "reason": "largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives"
+      },
+      "session_gap_1h": {
+        "n_groups": 33,
+        "largest_group_fraction": 0.5150564617314931,
+        "largest_group_positive_fraction": 0.7601246105919003,
+        "best_max_fold_fraction": 0.5150564617314931,
+        "best_max_val_positive_fraction": 0.7601246105919003,
+        "both_classes_everywhere": true,
+        "feasible": false,
+        "reason": "largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives"
+      },
+      "session_gap_6h": {
+        "n_groups": 11,
+        "largest_group_fraction": 0.5150564617314931,
+        "largest_group_positive_fraction": 0.7601246105919003,
+        "best_max_fold_fraction": 0.5150564617314931,
+        "best_max_val_positive_fraction": 0.7601246105919003,
+        "both_classes_everywhere": true,
+        "feasible": false,
+        "reason": "largest fold holds 0.515 of segments (> 0.35); one validation fold holds 0.760 of all anomalies (> 0.5); its training split would lose most positives"
+      }
+    },
+    "utc_day_group_composition": [
+      {
+        "group": "day19144",
+        "n": 821,
+        "anomalies": 244,
+        "channels": 7
+      },
+      {
+        "group": "day19019",
+        "n": 227,
+        "anomalies": 21,
+        "channels": 5
+      },
+      {
+        "group": "day19021",
+        "n": 204,
+        "anomalies": 19,
+        "channels": 6
+      },
+      {
+        "group": "day19020",
+        "n": 114,
+        "anomalies": 11,
+        "channels": 4
+      },
+      {
+        "group": "day18996",
+        "n": 104,
+        "anomalies": 0,
+        "channels": 3
+      },
+      {
+        "group": "day18997",
+        "n": 54,
+        "anomalies": 4,
+        "channels": 3
+      },
+      {
+        "group": "day19018",
+        "n": 32,
+        "anomalies": 11,
+        "channels": 4
+      },
+      {
+        "group": "day19029",
+        "n": 14,
+        "anomalies": 3,
+        "channels": 2
+      },
+      {
+        "group": "day19028",
+        "n": 11,
+        "anomalies": 5,
+        "channels": 2
+      },
+      {
+        "group": "day19033",
+        "n": 6,
+        "anomalies": 1,
+        "channels": 1
+      },
+      {
+        "group": "day19031",
+        "n": 4,
+        "anomalies": 0,
+        "channels": 1
+      },
+      {
+        "group": "day19032",
+        "n": 2,
+        "anomalies": 1,
+        "channels": 1
+      },
+      {
+        "group": "day19034",
+        "n": 1,
+        "anomalies": 1,
+        "channels": 1
+      }
+    ],
+    "decision": "GROUPED_CV_INFEASIBLE",
+    "protocol": "SECONDARY_segment_disjoint_channel_class_stratified",
+    "limitation": "Folds are segment-disjoint but not temporally independent: segments from the same UTC day / continuous observation session (and simultaneous channels) can fall in both training and validation. Results do NOT demonstrate temporal generalisation."
+  }
+}

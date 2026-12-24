@@ -1,0 +1,74 @@
+{
+  "formula": "scale=max((Q3-Q1)/1.349,1e-9); z=clip((v-median)/scale,-50,50)",
+  "fitted_on": "nominal segments of the fitting subset only",
+  "n_fit_segments": 566,
+  "n_nominal_used": 453,
+  "fit_index_hash": "4bdb95acaa30b964e75f0aa5",
+  "channels": {
+    "CADC0872": {
+      "median": 1.973835e-06,
+      "scale": 2.6079911045218682e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 112,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0873": {
+      "median": -1.59612e-06,
+      "scale": 2.4874184581171236e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 130,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0874": {
+      "median": 7.21651e-06,
+      "scale": 2.5195700518902893e-05,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 34,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0884": {
+      "median": 0.415234,
+      "scale": 0.5357187546330615,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 44,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0886": {
+      "median": 0.00917025,
+      "scale": 0.2894010378057821,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 2,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0888": {
+      "median": 0.0540137,
+      "scale": 0.45257375833951075,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 49,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0890": {
+      "median": 0.2127515,
+      "scale": 0.46768000370644924,
+      "cadence_s": 5.0,
+      "n_nominal_segments": 1,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0892": {
+      "median": 0.0726162,
+      "scale": 0.3788057820607858,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 47,
+      "fallback_to_all_nominal": false
+    },
+    "CADC0894": {
+      "median": 0.00528418,
+      "scale": 0.11602742772424017,
+      "cadence_s": 1.0,
+      "n_nominal_segments": 34,
+      "fallback_to_all_nominal": false
+    }
+  },
+  "tag": "fold0_inner0_stop",
+  "val_index_hash": "ce9e8d12cd2ad5b42fb1e558"
+}

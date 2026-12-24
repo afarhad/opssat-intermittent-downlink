@@ -1,0 +1,24 @@
+{
+  "models": [
+    "mlp",
+    "histgb"
+  ],
+  "threshold": 0.38876103526787764,
+  "validation_metrics": {
+    "n": 319,
+    "threshold": 0.38876103526787764,
+    "f1": 0.9465648854961832,
+    "precision": 0.9393939393939394,
+    "recall": 0.9538461538461539,
+    "accuracy": 0.9780564263322884,
+    "mcc": 0.9328022285254861,
+    "pr_auc": 0.9801379267707909,
+    "roc_auc": 0.992549969715324,
+    "tn": 250,
+    "fp": 4,
+    "fn": 3,
+    "tp": 62
+  },
+  "selection_rule": "Fixed equal-weight probability ensemble; threshold on development-validation only",
+  "status": "locked before a single official test evaluation"
+}

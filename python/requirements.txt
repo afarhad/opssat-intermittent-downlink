@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.5.2
+matplotlib==3.9.2
+joblib==1.5.2
+torch==2.10.0
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+pytest==8.3.4

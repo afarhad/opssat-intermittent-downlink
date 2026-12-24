@@ -1,0 +1,74 @@
+{
+  "campaign": "OPS_SAT_FeatureTransfer_V4_NestedCV",
+  "mode": "full",
+  "protocol": "SECONDARY_segment_disjoint_channel_class_stratified",
+  "grouped_cv_decision": "GROUPED_CV_INFEASIBLE",
+  "independence_limitation": "Folds are segment-disjoint but not temporally independent: segments from the same UTC day / continuous observation session (and simultaneous channels) can fall in both training and validation. Results do NOT demonstrate temporal generalisation.",
+  "n_official_train_segments": 1594,
+  "n_official_test_segments_excluded": 529,
+  "official_test_used_for_anything": false,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "cv_seed": 42,
+  "seeds": [
+    42,
+    1,
+    7,
+    123,
+    2024
+  ],
+  "epochs": 60,
+  "batch": 64,
+  "optimizer": "AdamW(lr=0.001, weight_decay=0.0001)",
+  "schedule": "CosineAnnealingLR(T_max=epochs), fixed budget, no early stopping",
+  "loss": "BCEWithLogitsLoss(pos_weight = n_neg/n_pos of current training subset)",
+  "fixed_threshold": 0.5,
+  "nested_threshold_grid": [
+    0.05,
+    0.95,
+    0.01
+  ],
+  "nested_scope": "all",
+  "hyperparameter_status": "Architectures/hyperparameters were preselected during V3 exploration on a single 1275/319 split; V4 estimates are CONDITIONAL validation of preselected candidates, not an independent architecture search.",
+  "architecture_status": "FCNN and OpsSatNet are reconstructions, not verified exact reproductions.",
+  "data_sha256": {
+    "dataset.csv": "b524177da6f516d5c9f63c7acbc385341f0ad42046ef20c1bed2d25e51b98f02",
+    "segments.csv": "d5201e9e751eb2a53a0ff7c11567dc4239f594ea4b479b2aa66fe67ddcbcb9ba",
+    "prepared_supervised.npz": "5fd1317e0536dc9180e1990d868e8b791e3c4941125d407b17471fe434544151",
+    "feature_spec.json": "44e757155b06cd202dce375f3a7954b494337f7e53557174ec9565c1c0332a1f",
+    "features.py": "216e1c54e7b9201113cc5f5bfa43b29315d65cf5935e312b5fa01d6a0d5bc05e"
+  },
+  "input_paths": {
+    "project_root": ".",
+    "data_dir": "datasets/OPSSAT-AD-v2/original",
+    "dataset_csv": "datasets/OPSSAT-AD-v2/original/dataset.csv",
+    "segments_csv": "datasets/OPSSAT-AD-v2/original/segments.csv",
+    "prepared_npz": "opssat_study/results/sota_supervised_v1/prepared/prepared_supervised.npz",
+    "feature_spec": "opssat_study/results/sota_supervised_v1/prepared/feature_spec.json",
+    "features_py": "OPS_SAT_FeatureTransfer_V4/original_source/sota_recovery/features.py"
+  },
+  "fold_index_hashes": [
+    {
+      "train": "96576a8fe56df19e7f0f7e90",
+      "val": "6f70f7d9245d8855557f2d95"
+    },
+    {
+      "train": "bd22808dd7ffabcf14f70ce5",
+      "val": "3df3aaa13f679c787da11194"
+    },
+    {
+      "train": "3b8111fb939175bdbcb76c40",
+      "val": "c7c176f73211e7212fcf6442"
+    },
+    {
+      "train": "73063b421207e88cb7a758c4",
+      "val": "eceef1e94c7bb088a9bdee32"
+    },
+    {
+      "train": "9ed3e587a8b68eb66cfae0be",
+      "val": "1cb5e84ca8ff6973bddb71d9"
+    }
+  ],
+  "code_fingerprint": "feb5a7959d16ad0ed24c6e597cf11cb044ca59a242278684cffbb4395ea8c380",
+  "updated": "2026-11-18T10:50:55"
+}

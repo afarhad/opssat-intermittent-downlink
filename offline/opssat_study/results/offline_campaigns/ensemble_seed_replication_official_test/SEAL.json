@@ -1,0 +1,60 @@
+{
+  "sealed_at": "2026-11-18T17:11:50",
+  "smoke": false,
+  "seeds": [
+    42,
+    1,
+    7,
+    123,
+    2024
+  ],
+  "protocol_sha256": "a99d463dea0afa3e7341b57a7ae63de8719d643134c3688dd1373cb98238c941",
+  "models": {
+    "42": {
+      "mlp.pt": "989468f61b899b6dc432fe45998b219b908d977f813599560135c3ba9b0d9c2e",
+      "histgb.joblib": "7fef534f2b1aa10c1217f1f5bf0c1a1885da72a666cccd0fc11ebe95df3399ee",
+      "theta_dev_val": 0.3887610352592625
+    },
+    "1": {
+      "mlp.pt": "3bee87b425d0de3fc0b41cf4938edf60c022e0195d60b8df7e25481478cb1ad6",
+      "histgb.joblib": "819e6a6b79f1caed80e38ab6496454baae4f06b6eb1766521aa380c5ebf46a0b",
+      "theta_dev_val": 0.2136339083747172
+    },
+    "7": {
+      "mlp.pt": "5142e6de3f2a622752e03f336c01341730631eeadf843a30d43d5223184fe86f",
+      "histgb.joblib": "c853bb03c365824d60357ec5db4ad857d841bfbe2bf3635284a406a5687e85c1",
+      "theta_dev_val": 0.40082783412598894
+    },
+    "123": {
+      "mlp.pt": "42424f78552bc119df201a3bd9aad2d0bf35b150ed34f31f9e858ac89bc8561b",
+      "histgb.joblib": "88bbd47320b76e44dfffa0926c1b531a85e38b42ec56be28b8793162615dcc5a",
+      "theta_dev_val": 0.4567396761538766
+    },
+    "2024": {
+      "mlp.pt": "7a540dc413d3d02b324f355842da00674b07b7bb48ffe4a5f664c69b06d9c86d",
+      "histgb.joblib": "2bc7e88979e6bc59caf190233b4cb292569c066825f1ecc315ed5b8df9e81382",
+      "theta_dev_val": 0.5880021095961682
+    }
+  },
+  "theta_seed_bagged": 0.49545004061087766,
+  "inputs": {
+    "prepared_supervised.npz": "5fd1317e0536dc9180e1990d868e8b791e3c4941125d407b17471fe434544151",
+    "feature_spec.json": "44e757155b06cd202dce375f3a7954b494337f7e53557174ec9565c1c0332a1f",
+    "tab_scaler.joblib": "404a8b4ed6dbb5f089ccd355c106ca109125600803b964aed75139b5e2a397b7",
+    "locked_selection.json": "b49e1a364e0c249af67de8d90eb112fffa030ec53130fc1037852ca44ac1ae24"
+  },
+  "sota_code": {
+    "train.py": "a71c6c086da154b1e08e32b710b7d9d350d0f536f4bfaccbd33b9387477a391d",
+    "models.py": "2f2ab53334646c5a5f2b43b3c20d09a0fa6f66283c66a524ab407795bfb11a8f",
+    "evaluate.py": "60b1ac79924825780509bcc1b0bc6b386ed2b989b16f8057478d1eef4d75d3d2",
+    "features.py": "216e1c54e7b9201113cc5f5bfa43b29315d65cf5935e312b5fa01d6a0d5bc05e"
+  },
+  "own_code": {
+    "rep_core.py": "ce605a54eddb9604a5320e7af9c6d43126367fa1949afb81d3850604dd8a6c00",
+    "rep_train.py": "45a1a55e5ab62a0dc3d3ce27f8fff7c53ca3f139918db5cffdf3cd220bb09f91",
+    "rep_evaluate.py": "c78beaf53c99c2441170a51fe222ac868471fbbf3df9d3e929726c57a97f5b84"
+  },
+  "device": "cuda",
+  "official_test_used": false,
+  "seal_sha256": "68211e3d77c9b8b4f7c245efb87b5e74530b5e06619bfa27c19ceb6f82617a56"
+}

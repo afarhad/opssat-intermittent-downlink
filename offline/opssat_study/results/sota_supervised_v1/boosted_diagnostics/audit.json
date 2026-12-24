@@ -1,0 +1,19 @@
+{
+  "models_loaded": [
+    "catboost",
+    "extratrees",
+    "fcnn18",
+    "fusion",
+    "fusion_transformer",
+    "histgb",
+    "lightgbm",
+    "mlp",
+    "xgboost"
+  ],
+  "development_samples": 319,
+  "anomalous": 65,
+  "candidates": "Singles and predeclared fixed combinations only",
+  "official_test_accessed": false,
+  "validation_bias": "Threshold and candidates evaluated on development labels; F1 is optimistic",
+  "selection_locked": false
+}

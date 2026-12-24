@@ -1,0 +1,9 @@
+study,id,input_features,mlp_hidden,mlp_parameters,mlp_dense_macs,mlp_dense_flops_lower_bound,counting_convention
+feature,F18,18,512-256-96,167361,164960,329920,Linear-matrix MACs; FLOPs=2*MACs; excludes LayerNorm/GELU/scaling and feature extraction
+feature,F27,27,512-256-96,171969,169568,339136,Linear-matrix MACs; FLOPs=2*MACs; excludes LayerNorm/GELU/scaling and feature extraction
+feature,F101,101,512-256-96,209857,207456,414912,Linear-matrix MACs; FLOPs=2*MACs; excludes LayerNorm/GELU/scaling and feature extraction
+feature,F110,110,512-256-96,214465,212064,424128,Linear-matrix MACs; FLOPs=2*MACs; excludes LayerNorm/GELU/scaling and feature extraction
+architecture,D1,110,512,57345,56832,113664,Linear-matrix MACs; FLOPs=2*MACs; excludes LayerNorm/GELU/scaling and feature extraction
+architecture,D2,110,512-256,189441,187648,375296,Linear-matrix MACs; FLOPs=2*MACs; excludes LayerNorm/GELU/scaling and feature extraction
+architecture,D3,110,512-256-96,214465,212064,424128,Linear-matrix MACs; FLOPs=2*MACs; excludes LayerNorm/GELU/scaling and feature extraction
+architecture,D4,110,512-256-128-64,231169,228416,456832,Linear-matrix MACs; FLOPs=2*MACs; excludes LayerNorm/GELU/scaling and feature extraction

@@ -1,0 +1,88 @@
+{
+  "campaign": "OPS_SAT_FeatureTransfer_V4_OfficialTest",
+  "models": [
+    {
+      "name": "FCNN_18",
+      "role": "primary"
+    },
+    {
+      "name": "FCNN_110",
+      "role": "primary"
+    },
+    {
+      "name": "OPS_raw",
+      "role": "primary"
+    },
+    {
+      "name": "OPS_110",
+      "role": "primary"
+    },
+    {
+      "name": "HistGB_18",
+      "role": "control"
+    },
+    {
+      "name": "HistGB_110",
+      "role": "control"
+    },
+    {
+      "name": "OPS_110_noBoth",
+      "role": "supplementary"
+    }
+  ],
+  "contrasts": [
+    {
+      "candidate": "FCNN_110",
+      "baseline": "FCNN_18",
+      "primary_metric": "f1",
+      "question": "primary: 110-feature FCNN vs published-18 FCNN"
+    },
+    {
+      "candidate": "OPS_110",
+      "baseline": "OPS_raw",
+      "primary_metric": "pr_auc",
+      "question": "primary: OpsSatNet with 110 features vs raw waveform"
+    },
+    {
+      "candidate": "HistGB_110",
+      "baseline": "HistGB_18",
+      "primary_metric": "pr_auc",
+      "question": "classical control: 110 vs 18 features"
+    },
+    {
+      "candidate": "FCNN_110",
+      "baseline": "HistGB_110",
+      "primary_metric": "f1",
+      "question": "neural vs classical on the same 110 features"
+    },
+    {
+      "candidate": "OPS_110",
+      "baseline": "FCNN_110",
+      "primary_metric": "pr_auc",
+      "question": "waveform model vs tabular model, both with 110 features"
+    },
+    {
+      "candidate": "OPS_110_noBoth",
+      "baseline": "OPS_110",
+      "primary_metric": "pr_auc",
+      "question": "supplementary: removing FiLM and attention"
+    }
+  ],
+  "contrast_metrics": [
+    "f1",
+    "pr_auc",
+    "mcc",
+    "precision",
+    "recall"
+  ],
+  "thresholds": {
+    "fixed_0.5": "fixed decision threshold 0.5 (primary, identical to CV reporting)",
+    "cv_oof_theta": "F1-maximising threshold on the pooled V4 5-fold out-of-fold predictions of the same model and seed (training partition only)"
+  },
+  "primary_statistic": "metric averaged over the 5 seeds (same seeds as V4 CV)",
+  "uncertainty": "paired bootstrap over test segments, stratified by label, 2000 resamples, percentile 95% interval of the seed-averaged difference",
+  "training": "refit on all 1,594 official training segments with the V4 settings (60 epochs, batch 64, AdamW 1e-3/1e-4, cosine, weighted BCE; HistGB as V4)",
+  "calibration": "per-channel nominal calibration fitted on all training nominal segments only",
+  "official_test_policy": "read only in phase 2, after SEAL.json exists; evaluated once; logged",
+  "protocol_sha256": "85ccc78dc4b46c6213c16486fc6ac2db302c43f21680808d7086bdf491bf7837"
+}

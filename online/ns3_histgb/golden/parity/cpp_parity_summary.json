@@ -1,0 +1,13 @@
+{
+  "segments": 2123,
+  "trees": 300,
+  "model_parity_max_abs_raw_diff": 0,
+  "model_parity_decision_disagreements": 0,
+  "end_to_end_max_abs_raw_diff": 1.62840852297,
+  "end_to_end_decision_disagreements": 0,
+  "segments_with_feature_difference": 15,
+  "official_test_f1_python": 0.968888888889,
+  "official_test_f1_cpp_end_to_end": 0.968888888889,
+  "mean_comparisons_per_segment": 1357.84455959,
+  "feature_cells": {"12": 8, "13": 7}
+}

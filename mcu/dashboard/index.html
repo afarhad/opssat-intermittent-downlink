@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HistGB detector on STM32</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head><body>
+<header><div class="wrap top"><div class="brand"><svg viewBox="0 0 40 32" width="39" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M3 15h5l4-11 6 24 5-18 4 10 4-5h6"/></svg>HistGB<span>Microcontroller test</span></div>
+<div id="watch">Read-only</div></div></header>
+<main class="wrap"><section class="title"><div><div class="eyebrow">FEASIBILITY TEST</div><h1>Telemetry anomaly detector</h1><div id="subtitle"></div></div></section>
+<div class="controls"><label>Run<select id="run"></select></label><div id="badge" role="status"></div></div>
+<div id="metrics"></div><div id="plots"></div><div id="tables"></div>
+<footer><span>Only the computation is timed, at the nominal 48 MHz. Segments arrive over USB; the radio is never switched on.</span><span>CSV and JSON files: mcu/logs</span></footer>
+</main></body></html>

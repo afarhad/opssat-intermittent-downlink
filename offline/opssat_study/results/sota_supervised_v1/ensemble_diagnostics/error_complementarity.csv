@@ -1,0 +1,7 @@
+other,baseline,baseline_errors,other_errors,both_wrong,baseline_wrong_other_correct,baseline_correct_other_wrong,error_disagreement
+extratrees,extratrees,8,8,8,0,0,0
+fusion_transformer,extratrees,8,9,5,3,4,7
+mlp,extratrees,8,9,5,3,4,7
+histgb,extratrees,8,10,6,2,4,6
+fcnn18,extratrees,8,14,6,2,8,10
+fusion,extratrees,8,14,7,1,7,8

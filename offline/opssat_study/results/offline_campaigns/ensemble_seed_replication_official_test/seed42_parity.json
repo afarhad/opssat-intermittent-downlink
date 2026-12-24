@@ -1,0 +1,9 @@
+{
+  "mlp_max_abs_diff": 0.0,
+  "histgb_max_abs_diff": 0.0,
+  "theta_dev_val_seed42": 0.3887610352592625,
+  "theta_locked": 0.38876103526787764,
+  "theta_abs_diff": 8.615164137637521e-12,
+  "exact": true,
+  "note": "exact: the seed-42 retrain reproduces the locked models"
+}

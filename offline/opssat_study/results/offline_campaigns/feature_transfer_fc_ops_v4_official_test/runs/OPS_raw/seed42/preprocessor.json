@@ -1,0 +1,13 @@
+{
+  "indices": [],
+  "quantile_range": [
+    10,
+    90
+  ],
+  "clip": [
+    -15,
+    15
+  ],
+  "center": null,
+  "scale": null
+}

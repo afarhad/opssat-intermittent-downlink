@@ -1,0 +1,74 @@
+{
+  "locked_config": {
+    "kind": "hgb",
+    "features": "F101",
+    "learning_rate": 0.07,
+    "max_iter": 300,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 5,
+    "class_weight": "balanced",
+    "name": "HGB_F101_lr0.07_it300_L15_m5_bal"
+  },
+  "family_theta_pooled_oof": {
+    "XGBOOST_F110": 0.4,
+    "LIGHTGBM_F110": 0.53,
+    "CATBOOST_F110": 0.27,
+    "EXTRATREES_F110": 0.4
+  },
+  "cv_mean_f1_nested": 0.9358463549522373,
+  "theta_pooled_oof": 0.45,
+  "pooled_oof_f1_at_theta": 0.9387755102040817,
+  "family_refit_rounds": {
+    "XGBOOST_F110": 298,
+    "LIGHTGBM_F110": 275,
+    "CATBOOST_F110": 140,
+    "EXTRATREES_F110": null
+  },
+  "default_cv_mean_f1_nested": 0.9221470102865238,
+  "rule": "max mean outer-fold F1 at nested \u03b8 over grid + HGB_BAG_F110; ties -> default, then smaller max_iter x max_leaf_nodes, then F110, then grid order; final \u03b8 = F1-optimal \u03b8 on pooled outer OOF (V4 grid, tie-break)",
+  "protocol_sha256": "62b50934e110dc31fe09e01003177efba3b901a4ab27d964221ec35bb3ecb994",
+  "ranking_top10": [
+    {
+      "model": "HGB_F101_lr0.07_it300_L15_m5_bal",
+      "cv_f1_nested": 0.9358463549522373
+    },
+    {
+      "model": "HGB_F110_lr0.07_it300_L15_m5_bal",
+      "cv_f1_nested": 0.9346233564415382
+    },
+    {
+      "model": "HGB_F101_lr0.035_it650_L15_m5_bal",
+      "cv_f1_nested": 0.9344075169912489
+    },
+    {
+      "model": "HGB_F110_lr0.035_it650_L15_m5_bal",
+      "cv_f1_nested": 0.9342159230774136
+    },
+    {
+      "model": "HGB_F110_lr0.035_it650_L31_m5_none",
+      "cv_f1_nested": 0.9339931874367213
+    },
+    {
+      "model": "HGB_F110_lr0.035_it450_L31_m5_none",
+      "cv_f1_nested": 0.933627618498136
+    },
+    {
+      "model": "HGB_F101_lr0.02_it1000_L15_m5_bal",
+      "cv_f1_nested": 0.9335328359131368
+    },
+    {
+      "model": "HGB_F101_lr0.035_it450_L15_m14_none",
+      "cv_f1_nested": 0.9328387617413207
+    },
+    {
+      "model": "HGB_F101_lr0.07_it300_L31_m5_none",
+      "cv_f1_nested": 0.9324720074057355
+    },
+    {
+      "model": "HGB_F101_lr0.035_it450_L31_m5_none",
+      "cv_f1_nested": 0.9323691716886898
+    }
+  ],
+  "locked_at": "2026-11-18T18:06:28",
+  "official_test_used": false
+}
